@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shopping Cart</title>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+
+  <!-- Header Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <i class="fa-solid fa-bag-shopping"></i>
+      <span>Shopping Cart</span>
+    </div>
+    <div class="cart-icon-wrapper" id="cartToggle">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span class="badge" id="cartCount">0</span>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <div class="container">
+    
+    <!-- Left Section: Search, Filters, Product Grid -->
+    <main class="main-content">
+      
+      <!-- Search Bar -->
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search products..." />
+        <button id="searchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="categories" id="categoryFilters">
+        <button class="filter-btn active" data-category="All">All</button>
+        <button class="filter-btn" data-category="Electronics">Electronics</button>
+        <button class="filter-btn" data-category="Clothing">Clothing</button>
+        <button class="filter-btn" data-category="Home & Kitchen">Home & Kitchen</button>
+        <button class="filter-btn" data-category="Beauty">Beauty</button>
+      </div>
+
+      <!-- Product Cards Grid -->
+      <div class="product-grid" id="productGrid">
+        <!-- Products injected dynamically by JS -->
+      </div>
+    </main>
+
+    <!-- Right Section: Cart Sidebar -->
+    <aside class="cart-sidebar">
+      <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button class="clear-btn" id="clearCartBtn">Clear All</button>
+      </div>
+
+      <!-- Cart Items List -->
+      <div class="cart-items" id="cartItems">
+        <!-- Cart items injected dynamically by JS -->
+      </div>
+
+      <!-- Cart Summary -->
+      <div class="cart-summary">
+        <div class="summary-row">
+          <span>Subtotal:</span>
+          <span id="subtotalPrice">$0.00</span>
+        </div>
+        <div class="summary-row">
+          <span>Shipping:</span>
+          <span id="shippingPrice">$5.00</span>
+        </div>
+        <div class="summary-row total-row">
+          <span>Total:</span>
+          <span id="totalPrice">$0.00</span>
+        </div>
+        <button class="checkout-btn">Proceed to Checkout</button>
+      </div>
+    </aside>
+
+  </div>
+
+  <script src="style.js"></script>
+</body>
+</html>
